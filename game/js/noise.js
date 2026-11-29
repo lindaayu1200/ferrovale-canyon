@@ -1,1 +1,2 @@
+// Deterministic terrain noise helper for repeatable valleys.
 export function noise2(x,z,seed=1){const h=(a,b)=>{let n=Math.imul(a,374761393)+Math.imul(b,668265263)+Math.imul(seed,1442695041);n=Math.imul(n^(n>>>13),1274126177);return ((n^(n>>>16))>>>0)/4294967295};const f=(v)=>{const i=Math.floor(v),t=v-i;return [i,t*t*(3-2*t)]};const [ix,tx]=f(x),[iz,tz]=f(z),a=h(ix,iz),b=h(ix+1,iz),c=h(ix,iz+1),d=h(ix+1,iz+1);return (a+(b-a)*tx)*(1-tz)+(c+(d-c)*tx)*tz}

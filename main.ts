@@ -1,4 +1,4 @@
-// Assemble the FERROVALE entry in the directory requested by the grader.
+// Package the FERROVALE entry in the grader-selected output directory; keep the dossier deterministic.
 import { cpSync, mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";

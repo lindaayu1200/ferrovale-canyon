@@ -4,6 +4,8 @@
 
 # FERROVALE
 
+> A magnetic canyon sandbox, authored around polarity and light.
+
 FERROVALE is a magnetic polarity canyon game. Place a lode-red source to pull through the canyon, or switch to lode-azure to push away. Your **CHARGE** resource powers the movement, while twelve crystals mark the route through the vale. The pale mist is the lose state, and the world shifts through a dusk-to-night cycle as the exploration continues.
 
 ## Run it

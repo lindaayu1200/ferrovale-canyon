@@ -1,3 +1,4 @@
+// FERROVALE scene bootstrap and game loop; shot setup keeps the authored camera poses.
 import * as THREE from '../lib/three.module.min.js';
 import {World} from './world.js';import {buildMeshes} from './mesh.js';import {Player} from './player.js';import {magnet} from './magnet.js';import {Sky} from './sky.js';import {AudioBed} from './audio.js';import {setupHud,updateHud} from './hud.js';import {shot,seed} from './shots.js';
 if(shot&&shot!=='title')document.body.classList.add('shot-mode');

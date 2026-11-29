@@ -1,3 +1,4 @@
+// Procedural canyon blocks and collectibles with a stable seed.
 import {noise2} from './noise.js';
 export const SIZE=128,H=40,kinds=['basalt','ridgeclay','verdant moss','palemist glass','lode-red','lode-azure','crystal','orebell','lanternwood'];
 export const colors=[0x343847,0x9b654f,0x587656,0xb4d5d2,0xec4c55,0x48bdec,0x8af7f0,0xe8b965,0xd49a52];
