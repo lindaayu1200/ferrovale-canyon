@@ -1,4 +1,4 @@
-import * as THREE from '../lib/three.module.js';
+import * as THREE from '../lib/three.module.min.js';
 import {World} from './world.js';import {buildMeshes} from './mesh.js';import {Player} from './player.js';import {magnet} from './magnet.js';import {Sky} from './sky.js';import {AudioBed} from './audio.js';import {setupHud,updateHud} from './hud.js';import {shot,seed} from './shots.js';
 if(shot&&shot!=='title')document.body.classList.add('shot-mode');
 const canvas=document.querySelector('#world'),renderer=new THREE.WebGLRenderer({canvas,antialias:true}),scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(72,innerWidth/innerHeight,.1,500),world=new World(seed),sky=new Sky(scene),meshes=buildMeshes(scene,world),player=new Player(camera,world,canvas),audio=new AudioBed();
